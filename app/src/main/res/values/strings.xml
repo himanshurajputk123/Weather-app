@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="weather_forecast">Weather forecast</string>
+    <string name="search_your_city">Search your city…</string>
+    <string name="a_search_icon_magnifying_glass">a search icon, magnifying glass</string>
+    <string name="clouds_with_a_sun_hidden_behind_the_clouds">clouds with a sun hidden behind the clouds</string>
+</resources>
